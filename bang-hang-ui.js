@@ -39,6 +39,7 @@
   const LOAI_EN={'Liền kề':'Townhouse','Song lập':'Semi-detached villa','Đơn lập':'Detached villa','1PN':'1BR','1PN+':'1BR+','2PN':'2BR','2PN+1':'2BR+1','3PN':'3BR'};
   const D=window.BANG_HANG; if(!D) return;
   let cur=(D.duan.find(x=>x.can.length)||D.duan[0]).id, lf='';
+  try{const q=new URLSearchParams(location.search).get('duan');if(q&&D.duan.some(x=>x.id===q))cur=q}catch(_){}
   const L=()=>window.HG_LANG==='en'?'en':'vi', t=k=>T[L()][k];
   const f=(x,d=3)=>x==null?'':x.toLocaleString(L()==='en'?'en-US':'vi-VN',{minimumFractionDigits:Math.min(2,d),maximumFractionDigits:d});
   const lo=x=>L()==='en'?(LOAI_EN[x]||x):x, hu=x=>L()==='en'?(HUONG_EN[x]||x):x;
@@ -47,9 +48,16 @@
   function tabs(){
     $('bh-ngay').textContent=D.capnhat;
     $('bh-tabs').innerHTML=D.duan.map(p=>`<button role="tab" data-id="${p.id}" aria-selected="${p.id===cur}">${p.ten}<small>${p.can.length}</small></button>`).join('');
-    $('bh-tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=b.dataset.id;lf='';render()});
+    $('bh-tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=b.dataset.id;lf='';try{history.replaceState(null,'','?duan='+cur)}catch(_){}render()});
+  }
+  function tom(){
+    if(!$('qc-tom'))return;
+    $('qc-tom').innerHTML=D.duan.filter(x=>x.can.length).map(x=>`<a href="bang-hang.html?duan=${x.id}"><b>${x.ten}</b><span>${t('tom')(x.can.length,f(minG(x),2))}</span></a>`).join('');
+    if($('qc-ngay'))$('qc-ngay').textContent=(L()==='en'?'Updated ':'Cập nhật ')+D.capnhat;
   }
   function render(){
+    tom();
+    if(!$('bh-b'))return;
     tabs();
     const p=D.duan.find(x=>x.id===cur), hv=p.can.some(u=>u.dtdat), cs=p.can.some(u=>u.toa);
     const loais=[...new Set(p.can.map(u=>u.loai))];
@@ -67,8 +75,6 @@
     const c=CSBH[p.id];
     $('bh-cs').innerHTML=c?c.map(x=>`<div><h3>${x[L()]}</h3><ul>${x.li.map(l=>`<li>${l[L()==='en'?1:0]}</li>`).join('')}</ul></div>`).join(''):`<div><h3>${t('cs')}</h3><p style="margin:0">${KHAC[L()]}</p></div>`;
     $('bh-cs').querySelectorAll('div').forEach(d=>d.setAttribute('data-noi18n',''));
-    $('qc-tom').innerHTML=D.duan.filter(x=>x.can.length).map(x=>`<div><b>${x.ten}</b><span>${t('tom')(x.can.length,f(minG(x),2))}</span></div>`).join('');
-    $('qc-ngay').textContent=(L()==='en'?'Updated ':'Cập nhật ')+D.capnhat;
   }
   ['bh-tabs','bh-loai','bh-dem','bh-h','bh-b','bh-cs','qc-tom','qc-ngay'].forEach(id=>{const e=document.getElementById(id);e&&e.setAttribute('data-noi18n','')});
   render();

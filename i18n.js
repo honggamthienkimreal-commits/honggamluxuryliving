@@ -162,6 +162,7 @@ const EN={
 'Studio 30–31 m² (513 căn), 1PN+ 50–51 m² (108 căn), 2PN 60–70 m² (133 căn), 28 căn loại khác':'Studio 30–31 m² (513 units), 1BR+ 50–51 m² (108), 2BR 60–70 m² (133), 28 other units','Căn hộ thương mại dịch vụ, sổ hồng sở hữu 50 năm':'Serviced (commercial) apartments, 50-year ownership certificate','VinWonders Hải Vân Bay':'VinWonders Hai Van Bay','Curated by Hồng Gấm':'Curated by Hong Gam','Hồng Gấm':'Hong Gam','Hồng Gấm · Hong Gam Realtor':'Hong Gam · Hong Gam Realtor','khoảng 32–200 m²':'about 32–200 m²',
 '20/04/2026 · Tuổi Trẻ':'20/04/2026 · Tuoi Tre','23/10/2026 · An ninh Thủ đô':'23/10/2026 · An Ninh Thu Do','11/11/2026 · Báo Pháp luật Việt Nam':'11/11/2026 · Vietnam Law newspaper','Tiền Phong':'Tien Phong','Ngôn ngữ / Language':'Language'
 };
+Object.assign(EN,window.HG_EN||{}); // câu chữ các trang con (i18n-trang.js, do tools/dung_web.py sinh ra)
 const PAT=[
  [/^Dạ, anh chị cho Gấm xin tên và SĐT Zalo để Gấm gửi bảng giá (.+) nhé\.$/,'Please share your name and Zalo number so I can send the $1 price list.'],
  [/^Dạ Gấm cảm ơn anh chị (.+)\. Gấm đã nhận thông tin và sẽ gọi hoặc nhắn Zalo số (\S+) trong 15 phút\. Cần gấp, anh chị gọi thẳng 0935 082 086 ạ\.$/,'Thank you, $1. I have your details and will call or message $2 within 15 minutes. If urgent, call 0935 082 086.'],
