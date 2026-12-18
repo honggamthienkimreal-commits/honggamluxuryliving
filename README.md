@@ -24,6 +24,6 @@ Website: https://honggamluxuryliving.vn — căn hộ nghỉ dưỡng cao cấp 
 
 ## Logo
 
-- `logo-mark.svg` – biểu tượng (khung vòm, chữ lồng HG, đường sóng biển)
+- `logo-mark.svg` – biểu tượng (khung tròn, chữ lồng HG, đường sóng biển)
 - `logo-hong-gam-luxury-living.png` – logo vuông 1024 px cho ảnh đại diện Fanpage, TikTok, Zalo
 - `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` – biểu tượng trên tab trình duyệt và màn hình điện thoại

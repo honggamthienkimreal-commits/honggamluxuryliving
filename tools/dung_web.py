@@ -240,7 +240,7 @@ def sub_menu(key):
 
 
 LOGO = ('<a class="logo" href="index.html" data-noi18n aria-label="Hồng Gấm Luxury Living · Trang chủ">'
-        '<img class="lm" src="logo-mark.svg" alt="" width="48" height="60">'
+        '<img class="lm" src="logo-mark.svg" alt="" width="60" height="60">'
         '<span class="lt"><span class="ln">Hồng Gấm</span><span class="lr">Luxury Living</span></span></a>')
 
 
@@ -481,7 +481,6 @@ def trang_chu():
     <div class="hpic"><img src="portrait.png" alt="Chân dung chuyên viên tư vấn trong áo vest trắng"></div>
   </div>
 </section>
-<div class="mq" aria-hidden="true"><div>{"".join(f"<span>{d['ten']}</span><span>✦</span>" for d in DUAN * 2)}</div></div>
 <section id="danh-muc"><div class="wrap">
   <div class="center rv"><span class="eb">{w("Danh mục", "Categories")}</span>{E("h2", "Anh chị đang tìm <em>điều gì?</em>", "What are you <em>looking for?</em>")}
   <p class="lead">{w("Mỗi danh mục là một trang riêng, có đủ dự án, bảng hàng và cách chị đồng hành.", "Each category has its own page with projects, price lists and how I can help.")}</p></div>
@@ -529,15 +528,15 @@ def bat_dong_san():
     for cid, ten, mo, ids in CDT:
         rows = ''.join(proj_row(BY[i], rev=k % 2 == 1) for k, i in enumerate(ids))
         groups += f'''<section class="cdt" id="{cid}"><div class="wrap">
-  <div class="head2 rv"><div><span class="eb">{w("Chủ đầu tư", "Developer")}</span><h2>{ten}</h2></div><p class="tg">{len(ids)} <span>{w("dự án chị đang phân phối", "projects I distribute")}</span></p></div>
+  <div class="head2 rv"><div><span class="eb">{w("Chủ đầu tư", "Developer")}</span><h2>{ten}</h2></div></div>
   <p class="lead rv">{mo}</p>
   {rows}
 </div></section>'''
     jump = ''.join(f'<a href="#{cid}">{ten}<small>{len(ids)}</small></a>' for cid, ten, _, ids in CDT)
     body = page_head('hv1', [(w('Bất động sản', 'Real estate'), '')], w('Dự án căn hộ · Đà Nẵng', 'Apartment projects · Da Nang'),
                      w('Bất động sản', 'Real estate'),
-                     w('Các dự án chị đang trực tiếp phân phối, chia theo chủ đầu tư. Mỗi dự án có trang riêng với thông tin, hình ảnh, VR 360° và bảng hàng.',
-                       'The projects I distribute directly, grouped by developer. Each has its own page with details, photos, a VR 360° tour and the price list.')) + \
+                     w('Các dự án chia theo chủ đầu tư. Mỗi dự án có trang riêng với thông tin, hình ảnh, VR 360° và bảng hàng.',
+                       'Projects grouped by developer. Each has its own page with details, photos, a VR 360° tour and the price list.')) + \
         f'<div class="wrap"><nav class="jump" aria-label="{w("Chủ đầu tư", "Developer")}">{jump}<a href="bang-hang.html">{w("Bảng hàng", "Price list")}</a></nav></div>' + groups + \
         f'''<section id="loai-hinh" style="background:var(--deep)"><div class="wrap">
   <div class="rv"><span class="eb">Khám phá theo loại hình</span><h2>Anh chị đang tìm<br><em>một nơi như thế nào?</em></h2>
@@ -593,12 +592,10 @@ def nghi_duong():
     ]
     cards = ''.join(f'<div><h3>{w(a, b)}</h3><p>{w(c, d)}</p></div>' for a, b, c, d in luu_y)
     body = page_head('hv7', [(w('BĐS nghỉ dưỡng', 'Resort property'), '')], w('Nghỉ dưỡng · Đà Nẵng', 'Resort living · Da Nang'),
-                     w('BĐS nghỉ dưỡng', 'Resort property'),
-                     w('Một căn nhà bên biển để gia đình về nghỉ, và để căn hộ làm việc khi anh chị vắng nhà.',
-                       'A home by the sea for family holidays, and a unit that earns while you are away.')) + f'''
+                     w('BĐS nghỉ dưỡng', 'Resort property')) + f'''
 <section><div class="wrap">
-  <div class="center rv"><span class="eb">{w("Dự án nghỉ dưỡng", "Resort projects")}</span><h2>{w("Ba dự án chị chọn", "Three projects I recommend")}</h2>
-  <p class="lead">{w("Bất động sản nghỉ dưỡng hợp với người cần ngôi nhà thứ hai gần biển, hoặc muốn cho khách du lịch thuê. Đây là ba dự án chị đang phân phối thuộc nhóm này.", "Resort property suits buyers who want a second home near the sea or plan to rent to tourists. These are the three projects I distribute in this group.")}</p></div>
+  <div class="center rv"><span class="eb">{w("Dự án nghỉ dưỡng", "Resort projects")}</span>
+  <p class="lead">{w("Bất động sản nghỉ dưỡng hợp với người cần ngôi nhà thứ hai gần biển, hoặc muốn cho khách du lịch thuê.", "Resort property suits buyers who want a second home near the sea or plan to rent to tourists.")}</p></div>
   {rows}
 </div></section>
 <section id="luu-y" style="background:var(--deep)"><div class="wrap">
@@ -684,7 +681,7 @@ def tu_van():
                      w('Chọn căn bằng con số: dòng tiền, pháp lý và chính sách bán hàng, đặt cạnh nhau trước khi anh chị quyết định.',
                        'Choose with numbers: cash flow, legal status and sales policy side by side before you decide.')) + f'''
 <section id="dich-vu"><div class="wrap">
-  <div class="center rv"><span class="eb">Dịch vụ</span><h2>{w("Chị làm gì cho anh chị", "How I help")}</h2>
+  <div class="center rv"><span class="eb">Dịch vụ</span>
   <p class="lead">Mỗi khách hàng có một bài toán riêng. Chị đi cùng anh chị từ lúc chọn căn tới khi nhận nhà và khai thác.</p></div>
   {SVC}
 </div></section>
@@ -719,7 +716,7 @@ def tin_tuc():
                      w('Điểm tin ngắn từ tài liệu dự án, bài báo đáng đọc và các cột mốc của thị trường Đà Nẵng.',
                        'Short briefs from project documents, press coverage worth reading and milestones in the Da Nang market.')) + f'''
 <section id="diem-tin"><div class="wrap">
-  <div class="rv"><span class="eb">{w("Điểm tin dự án", "Project briefs")}</span><h2>{w("Chị tóm tắt cho anh chị", "Summaries from me")}</h2></div>
+  <div class="rv"><span class="eb">{w("Điểm tin dự án", "Project briefs")}</span></div>
   <div class="news rv">{"".join(news_card(b) for b in BAI)}</div>
 </div></section>
 <section id="bao-chi" style="background:var(--deep)"><div class="wrap">
