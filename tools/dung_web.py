@@ -1,7 +1,7 @@
 """Dựng toàn bộ website Hồng Gấm Luxury Living (nhiều trang) từ một nguồn.
 
 Chạy:  python3 tools/dung_web.py
-Sinh ra: index.html, bat-dong-san.html, du-an-*.html, bds-nghi-duong.html, bds-cho-thue.html,
+Sinh ra: index.html, bat-dong-san.html, du-an-*.html, bds-cho-thue.html,
          tu-van-dau-tu.html, tin-tuc.html, tin-*.html, lien-he.html, gioi-thieu.html, bang-hang.html,
          404.html, sitemap.xml, robots.txt và i18n-trang.js (bản tiếng Anh của câu chữ mới).
 
@@ -191,8 +191,7 @@ for b in BAI:
 
 # ---------------------------------------------------------------- khung trang
 NAV = [
-    ('bat-dong-san', w('Bất động sản', 'Real estate'), 'bat-dong-san.html'),
-    ('nghi-duong', w('BĐS nghỉ dưỡng', 'Resort property'), 'bds-nghi-duong.html'),
+    ('bat-dong-san', w('Dự án Bất Động Sản', 'Real estate projects'), 'bat-dong-san.html'),
     ('cho-thue', w('BĐS cho thuê', 'Rentals'), 'bds-cho-thue.html'),
     ('tu-van', w('Tư vấn đầu tư', 'Investment advice'), 'tu-van-dau-tu.html'),
     ('tin-tuc', w('Tin tức', 'News'), 'tin-tuc.html'),
@@ -264,8 +263,8 @@ def footer():
     return f'''<footer><div class="wrap">
   <div class="fcols">
     <div class="fbrand">{LOGO}<p class="tg">{TAGLINE}</p><p>{w("Căn hộ nghỉ dưỡng cao cấp tại Đà Nẵng", "Luxury resort apartments in Da Nang")}</p></div>
-    <nav aria-label="{w("Dự án", "Projects")}"><b>{w("Bất động sản", "Real estate")}</b>{duan}<a href="bang-hang.html">{w("Bảng hàng", "Price list")}</a></nav>
-    <nav aria-label="{w("Dịch vụ", "Services")}"><b>{w("Dịch vụ", "Services")}</b><a href="bds-nghi-duong.html">{w("BĐS nghỉ dưỡng", "Resort property")}</a><a href="bds-cho-thue.html">{w("BĐS cho thuê", "Rentals")}</a><a href="tu-van-dau-tu.html">{w("Tư vấn đầu tư", "Investment advice")}</a><a href="tin-tuc.html">{w("Tin tức", "News")}</a><a href="gioi-thieu.html">{w("Về chúng tôi", "About us")}</a></nav>
+    <nav aria-label="{w("Dự án", "Projects")}"><b>{w("Dự án Bất Động Sản", "Real estate projects")}</b>{duan}<a href="bang-hang.html">{w("Bảng hàng", "Price list")}</a></nav>
+    <nav aria-label="{w("Dịch vụ", "Services")}"><b>{w("Dịch vụ", "Services")}</b><a href="bds-cho-thue.html">{w("BĐS cho thuê", "Rentals")}</a><a href="tu-van-dau-tu.html">{w("Tư vấn đầu tư", "Investment advice")}</a><a href="tin-tuc.html">{w("Tin tức", "News")}</a><a href="gioi-thieu.html">{w("Về chúng tôi", "About us")}</a></nav>
     <div><b>{w("Liên hệ", "Contact")}</b><a href="tel:{PHONE}">{PHONE_SHOW}</a><a href="{ZALO}" target="_blank" rel="noopener">Zalo</a>{mail}<a href="https://www.facebook.com/honggamdc/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@gam14595" target="_blank" rel="noopener">TikTok</a></div>
   </div>
   <div class="fb"><span>© 2026 Hồng Gấm Luxury Living · {TAGLINE}</span><span>Hình ảnh dự án thuộc chủ đầu tư Sun Group và Vinhomes · Thông tin mang tính tham khảo</span></div>
@@ -407,7 +406,7 @@ def news_card(b):
 
 
 TYPES = '''<div class="types rv">
-    <a class="ty" href="bds-nghi-duong.html"><img src="img/ss1.jpg" alt="" loading="lazy"><h3>Căn hộ mặt biển</h3><span>Sun Saphia · Symphony 5 · FourS · Cora Tower</span><u>Xem dự án →</u></a>
+    <a class="ty" href="bat-dong-san.html#sun-group"><img src="img/ss1.jpg" alt="" loading="lazy"><h3>Căn hộ mặt biển</h3><span>Sun Saphia · Symphony 5 · FourS · Cora Tower</span><u>Xem dự án →</u></a>
     <a class="ty" href="du-an-hai-van-bay.html"><img src="img/hv4.jpg" alt="" loading="lazy"><h3>Nhà phố liền kề</h3><span>Bạch Vân, Đảo Ngọc · Vinhomes Hải Vân Bay</span><u>Xem dự án →</u></a>
     <a class="ty" href="du-an-hai-van-bay.html"><img src="img/hv3.jpg" alt="" loading="lazy"><h3>Biệt thự đơn lập, song lập</h3><span>Vịnh Mây, Bạch Vân · Vinhomes Hải Vân Bay</span><u>Xem dự án →</u></a>
     <a class="ty" href="bds-cho-thue.html"><img src="img/hv8.jpg" alt="" loading="lazy"><h3>Nghỉ dưỡng và cho thuê</h3><span>Gần VinWonders, biển và trung tâm Đà Nẵng</span><u>Xem dự án →</u></a>
@@ -456,8 +455,7 @@ def ul(items_vi, items_en, cls='chk'):
 # ================================================================= TRANG CHỦ
 def trang_chu():
     cats = [
-        ('bat-dong-san.html', 'ss1', w('Bất động sản', 'Real estate'), w('Dự án căn hộ theo chủ đầu tư Sun Group, Vinhomes', 'Apartment projects by Sun Group and Vinhomes')),
-        ('bds-nghi-duong.html', 'hv7', w('BĐS nghỉ dưỡng', 'Resort property'), w('Căn hộ biển, condotel, biệt thự ven vịnh', 'Beach apartments, condotels, bayside villas')),
+        ('bat-dong-san.html', 'ss1', w('Dự án Bất Động Sản', 'Real estate projects'), w('Dự án căn hộ theo chủ đầu tư Sun Group, Vinhomes', 'Apartment projects by Sun Group and Vinhomes')),
         ('bds-cho-thue.html', 'sy3', w('BĐS cho thuê', 'Rentals'), w('Tìm căn thuê hoặc ký gửi căn của anh chị', 'Find a rental or list your own property')),
         ('tu-van-dau-tu.html', 'fo3', w('Tư vấn đầu tư', 'Investment advice'), w('Dòng tiền, pháp lý, chọn căn đúng mục tiêu', 'Cash flow, legal checks, choosing the right unit')),
     ]
@@ -533,8 +531,8 @@ def bat_dong_san():
   {rows}
 </div></section>'''
     jump = ''.join(f'<a href="#{cid}">{ten}<small>{len(ids)}</small></a>' for cid, ten, _, ids in CDT)
-    body = page_head('hv1', [(w('Bất động sản', 'Real estate'), '')], w('Dự án căn hộ · Đà Nẵng', 'Apartment projects · Da Nang'),
-                     w('Bất động sản', 'Real estate'),
+    body = page_head('hv1', [(w('Dự án Bất Động Sản', 'Real estate projects'), '')], w('Dự án căn hộ · Đà Nẵng', 'Apartment projects · Da Nang'),
+                     w('Dự án Bất Động Sản', 'Real estate projects'),
                      w('Các dự án chia theo chủ đầu tư. Mỗi dự án có trang riêng với thông tin, hình ảnh, VR 360° và bảng hàng.',
                        'Projects grouped by developer. Each has its own page with details, photos, a VR 360° tour and the price list.')) + \
         f'<div class="wrap"><nav class="jump" aria-label="{w("Chủ đầu tư", "Developer")}">{jump}<a href="bang-hang.html">{w("Bảng hàng", "Price list")}</a></nav></div>' + groups + \
@@ -543,7 +541,7 @@ def bat_dong_san():
   <p class="lead">Có người muốn ngắm bình minh từ ban công trên cao, có người tìm một căn nhà phố gần biển cho cả gia đình. Mỗi loại hình mở ra một cách sống riêng.</p></div>
   {TYPES}
 </div></section>''' + contact()
-    page('bat-dong-san.html', w('Bất động sản', 'Real estate'),
+    page('bat-dong-san.html', w('Dự án Bất Động Sản', 'Real estate projects'),
          'Dự án căn hộ Sun Group và Vinhomes tại Đà Nẵng: Sun Saphia Residence, Sun Symphony 5, FourS Tower, Cora Tower, Vinhomes Hải Vân Bay.',
          body, 'bat-dong-san', 'hv1')
 
@@ -558,7 +556,7 @@ def du_an():
         vr = f'<a class="btn ol" href="{d["vr"]}" target="_blank" rel="noopener">◎ Tham quan VR 360°</a>' if d['vr'] else ''
         imgs = ''.join(f'<img src="img/{i}.jpg" alt="{d["ten"]}" loading="lazy">' for i in d['img'])
         nd = f'<p>{ND_LYDO[d["id"]]}</p>' if d['id'] in ND_LYDO else ''
-        body = f'''<section class="dh" style="background-image:url(img/{d["hero"]}.jpg)"><div class="wrap"><nav class="bc" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> &nbsp;/&nbsp; <a href="bat-dong-san.html">Bất động sản</a> &nbsp;/&nbsp; <a href="bat-dong-san.html#{cdt[0]}">{cdt[1]}</a> &nbsp;/&nbsp; <span>{d["ten"]}</span></nav><span class="eb">{d["eb"]}</span><h1>{d["ten"]}</h1></div></section>
+        body = f'''<section class="dh" style="background-image:url(img/{d["hero"]}.jpg)"><div class="wrap"><nav class="bc" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> &nbsp;/&nbsp; <a href="bat-dong-san.html">Dự án Bất Động Sản</a> &nbsp;/&nbsp; <a href="bat-dong-san.html#{cdt[0]}">{cdt[1]}</a> &nbsp;/&nbsp; <span>{d["ten"]}</span></nav><span class="eb">{d["eb"]}</span><h1>{d["ten"]}</h1></div></section>
 <div class="wrap"><div class="dfacts">{facts}</div>
 <div class="dov"><div><span class="eb">Tổng quan</span><h2>Về <em>{d["ten"]}</em></h2><p class="lead">{d["gt"]}</p>{nd}
 <div class="dacts"><a class="btn" href="#lien-he" data-proj="{d["ten"]}">Nhận bảng giá</a><a class="btn ol" href="bang-hang.html?duan={d["id"]}">{w("Xem bảng hàng", "View price list")}</a>{vr}</div></div>
@@ -641,7 +639,7 @@ def cho_thue():
 </div></section>
 <section><div class="wrap center rv"><span class="eb">{w("Sau khi nhận nhà", "After handover")}</span><h2>{w("Mua để cho thuê?", "Buying to rent out?")}</h2>
   <p class="lead">{w("Với khách mua căn hộ tại các dự án chị phân phối, chị hỗ trợ nhận nhà, hoàn thiện nội thất và kết nối khai thác cho thuê ngay khi bàn giao.", "For buyers in the projects I distribute, I help with handover, interior fit-out and finding tenants as soon as the unit is delivered.")}</p>
-  <div class="acts" style="justify-content:center"><a class="btn ol" href="bds-nghi-duong.html">{w("Xem BĐS nghỉ dưỡng", "See resort property")}</a><a class="btn ol" href="tu-van-dau-tu.html">{w("Tư vấn đầu tư", "Investment advice")}</a></div>
+  <div class="acts" style="justify-content:center"><a class="btn ol" href="bat-dong-san.html">Xem dự án</a><a class="btn ol" href="tu-van-dau-tu.html">{w("Tư vấn đầu tư", "Investment advice")}</a></div>
 </div></section>
 {contact("Chưa chọn dự án", "Tìm căn thuê", w("Gửi nhu cầu thuê hoặc ký gửi", "Send a rental brief or listing"), w("Cho chị biết khu vực, loại căn, ngân sách và thời gian thuê. Chủ nhà ký gửi ghi rõ dự án, mã căn và giá mong muốn.", "Tell me the area, unit type, budget and lease length. Owners, please include the project, unit code and asking rent."))}'''
     page('bds-cho-thue.html', w('BĐS cho thuê', 'Rentals'),
@@ -797,7 +795,7 @@ def gioi_thieu():
 
 
 def bang_hang():
-    body = page_head('ss5', [(w('Bất động sản', 'Real estate'), 'bat-dong-san.html'), (w('Bảng hàng', 'Price list'), '')], 'Quỹ căn độc quyền',
+    body = page_head('ss5', [(w('Dự án Bất Động Sản', 'Real estate projects'), 'bat-dong-san.html'), (w('Bảng hàng', 'Price list'), '')], 'Quỹ căn độc quyền',
                      w('Bảng hàng', 'Price list')) + '''
 <section id="bang-hang"><div class="wrap">
   <div class="center rv"><span class="eb">Bảng hàng</span><h2>Căn đang <em>sẵn sàng bán</em></h2>
@@ -825,7 +823,6 @@ def main():
     trang_chu()
     bat_dong_san()
     du_an()
-    nghi_duong()
     cho_thue()
     tu_van()
     tin_tuc()

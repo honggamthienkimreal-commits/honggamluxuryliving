@@ -8,8 +8,7 @@ Website: https://honggamluxuryliving.vn — căn hộ nghỉ dưỡng cao cấp 
 
 | Menu | Trang |
 |---|---|
-| Bất động sản (theo chủ đầu tư → dự án) | `bat-dong-san.html`, `du-an-*.html`, `bang-hang.html` |
-| BĐS nghỉ dưỡng | `bds-nghi-duong.html` |
+| Dự án Bất Động Sản (theo chủ đầu tư → dự án) | `bat-dong-san.html`, `du-an-*.html`, `bang-hang.html` |
 | BĐS cho thuê | `bds-cho-thue.html` |
 | Tư vấn đầu tư | `tu-van-dau-tu.html` |
 | Tin tức / Điểm tin | `tin-tuc.html`, `tin-*.html` |
