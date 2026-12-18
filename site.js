@@ -124,7 +124,7 @@
   const greet=()=>{bot(OPEN?'Dạ chào anh chị, Hồng Gấm đây ạ, chuyên viên tư vấn các dự án Sun Group và Vinhomes tại Đà Nẵng. Anh chị đang quan tâm nội dung nào ạ?':'Dạ chào anh chị, Hồng Gấm đây ạ. Hiện ngoài giờ trực (8h–21h), anh chị cứ để lại thông tin, Gấm liên hệ lại trước 9h sáng mai. Anh chị quan tâm nội dung nào ạ?');menu()};
   $('#ch-st').textContent=OPEN?'Đang trực tuyến · trả lời trong 5 phút':'Ngoài giờ · phản hồi trước 9h sáng';
   const open=()=>{$('#chat').hidden=false;$('#teaser').hidden=true;$('#fab').textContent='Đóng';$('#fab').setAttribute('aria-expanded','true');if(!started){started=true;greet()}try{sessionStorage.setItem('chat','1')}catch(_){}};
-  const close=()=>{$('#chat').hidden=true;$('#fab').textContent='✦ Trợ lý';$('#fab').setAttribute('aria-expanded','false')};
+  const close=()=>{$('#chat').hidden=true;$('#fab').textContent='Tư vấn trực tiếp';$('#fab').setAttribute('aria-expanded','false')};
   $('#fab').onclick=()=>$('#chat').hidden?open():close();
   document.querySelectorAll('a[href="#chat-mo"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open()}));
   $('#ch-x').onclick=close;$('#teaser').onclick=open;

@@ -278,7 +278,7 @@ CHUNG_CUOI = '''<div id="lb" role="dialog" aria-label="Xem ảnh lớn"><img alt
  <div class="ch-ch"><a href="tel:0935082086">Gọi 0935 082 086</a><a href="https://zalo.me/0935082086" target="_blank" rel="noopener">Zalo</a><a href="https://wa.me/84935082086" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/honggam_cskh_bot" target="_blank" rel="noopener">Telegram</a><a href="https://m.me/honggamdc" target="_blank" rel="noopener">Messenger</a><a href="https://www.tiktok.com/@gam14595" target="_blank" rel="noopener">TikTok</a></div>
 </div>
 <button id="teaser" type="button" hidden>Gấm gửi anh chị bảng giá tháng 12 ngay nhé, bấm để chat</button>
-<div class="fl3"><a class="fp" href="https://zalo.me/0935082086" target="_blank" rel="noopener">Zalo</a><a class="fp" href="tel:0935082086">Gọi ngay</a><button class="btn" id="fab" type="button" aria-expanded="false" aria-controls="chat">✦ Trợ lý</button></div>'''
+<div class="fl3"><a class="fp" href="https://zalo.me/0935082086" target="_blank" rel="noopener">Zalo</a><a class="fp" href="tel:0935082086">Gọi ngay</a><button class="btn" id="fab" type="button" aria-expanded="false" aria-controls="chat">''' + w("Tư vấn trực tiếp", "Live chat") + '''</button></div>'''
 
 PAGES = []  # đường dẫn cho sitemap
 
@@ -469,7 +469,7 @@ def trang_chu():
       <p class="tg">{TAGLINE}</p>
       <p>{w("Tư vấn căn hộ, căn hộ nghỉ dưỡng và biệt thự của Sun Group, Vinhomes tại Đà Nẵng: chọn đúng căn để ở, nghỉ dưỡng hay khai thác dòng tiền.", "Advice on apartments, resort apartments and villas by Sun Group and Vinhomes in Da Nang: the right unit to live in, holiday in or rent out.")}</p>
       <div class="crumb">Curated by Hồng Gấm</div>
-      <div class="acts"><a class="btn" href="bang-hang.html">{w("Xem bảng hàng", "View price list")}</a><a class="btn ol" href="bat-dong-san.html">Xem dự án</a></div>
+      <div class="acts"><a class="btn" href="bang-hang.html">{w("Xem bảng hàng", "View price list")}</a><a class="btn ol" href="#chat-mo">{w("Chat tư vấn ngay", "Chat now")}</a></div>
       <div class="facts">
         <div><b>300m</b><span>Sun Saphia cách biển</span></div>
         <div><b>30 tầng</b><span>Tháp căn hộ Sun Saphia</span></div>
