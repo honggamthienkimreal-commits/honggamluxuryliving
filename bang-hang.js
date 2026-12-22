@@ -1169,6 +1169,595 @@ window.BANG_HANG={
     }
    ],
    "csbh": {}
+  },
+  {
+   "id": "newtown-diamond",
+   "ten": "Newtown Diamond",
+   "can": [
+    {
+     "ma": "D-0801",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.12,
+     "huong": "TN",
+     "gia": 9.739
+    },
+    {
+     "ma": "D-0803",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.45,
+     "huong": "ĐB",
+     "gia": 10.943
+    },
+    {
+     "ma": "D-0805",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 13.57
+    },
+    {
+     "ma": "D-0806",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 13.976
+    },
+    {
+     "ma": "D-0808",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.45,
+     "huong": "ĐB",
+     "gia": 11.864
+    },
+    {
+     "ma": "D-0810",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 100.76,
+     "huong": "TN",
+     "gia": 10.215
+    },
+    {
+     "ma": "D-1701",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.12,
+     "huong": "TN",
+     "gia": 9.388
+    },
+    {
+     "ma": "D-1703",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.45,
+     "huong": "ĐB",
+     "gia": 10.548
+    },
+    {
+     "ma": "D-1705",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 13.08
+    },
+    {
+     "ma": "D-1706",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 13.472
+    },
+    {
+     "ma": "D-1708",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.45,
+     "huong": "ĐB",
+     "gia": 11.436
+    },
+    {
+     "ma": "D-1710",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 100.76,
+     "huong": "TN",
+     "gia": 9.847
+    },
+    {
+     "ma": "D-1901",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.12,
+     "huong": "TN",
+     "gia": 9.452
+    },
+    {
+     "ma": "D-1903",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.45,
+     "huong": "ĐB",
+     "gia": 10.619
+    },
+    {
+     "ma": "D-1905",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 13.169
+    },
+    {
+     "ma": "D-1906",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 13.564
+    },
+    {
+     "ma": "D-2301",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.12,
+     "huong": "TN",
+     "gia": 9.578
+    },
+    {
+     "ma": "D-2303",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.45,
+     "huong": "ĐB",
+     "gia": 10.762
+    },
+    {
+     "ma": "D-2305",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 13.346
+    },
+    {
+     "ma": "D-2306",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 13.746
+    },
+    {
+     "ma": "D-2308",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.45,
+     "huong": "ĐB",
+     "gia": 11.668
+    },
+    {
+     "ma": "D-2310",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 100.76,
+     "huong": "TN",
+     "gia": 10.046
+    },
+    {
+     "ma": "D-3301",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.12,
+     "huong": "TN",
+     "gia": 9.896
+    },
+    {
+     "ma": "D-3303",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 101.45,
+     "huong": "ĐB",
+     "gia": 11.118
+    },
+    {
+     "ma": "D-3305",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 13.788
+    },
+    {
+     "ma": "D-3306",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 131.46,
+     "huong": "ĐB",
+     "gia": 14.201
+    },
+    {
+     "ma": "D-3310",
+     "toa": "D · chủ đầu tư",
+     "loai": "3PN",
+     "dt": 100.76,
+     "huong": "TN",
+     "gia": 10.379
+    },
+    {
+     "ma": "D-0802",
+     "toa": "D · chuyển nhượng",
+     "loai": "1PN+1",
+     "dt": 68.12,
+     "huong": "TB",
+     "gia": 5.454
+    },
+    {
+     "ma": "D-0809",
+     "toa": "D · chuyển nhượng",
+     "loai": "1PN+1",
+     "dt": 68.12,
+     "huong": "ĐN",
+     "gia": 6.251
+    },
+    {
+     "ma": "D-0811",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 78.16,
+     "huong": "TN",
+     "gia": 6.532
+    },
+    {
+     "ma": "D-0812A",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 94.39,
+     "huong": "TN",
+     "gia": 7.888
+    },
+    {
+     "ma": "D-0812B",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 78.16,
+     "huong": "TN",
+     "gia": 6.532
+    },
+    {
+     "ma": "D-1702",
+     "toa": "D · chuyển nhượng",
+     "loai": "1PN+1",
+     "dt": 68.12,
+     "huong": "TB",
+     "gia": 5.625
+    },
+    {
+     "ma": "D-1709",
+     "toa": "D · chuyển nhượng",
+     "loai": "1PN+1",
+     "dt": 68.12,
+     "huong": "ĐN",
+     "gia": 6.447
+    },
+    {
+     "ma": "D-1711",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 78.16,
+     "huong": "TN",
+     "gia": 6.737
+    },
+    {
+     "ma": "D-1712",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 94.39,
+     "huong": "TN",
+     "gia": 8.136
+    },
+    {
+     "ma": "D-1712A",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 94.39,
+     "huong": "TN",
+     "gia": 8.136
+    },
+    {
+     "ma": "D-1902",
+     "toa": "D · chuyển nhượng",
+     "loai": "1PN+1",
+     "dt": 68.12,
+     "huong": "TB",
+     "gia": 5.664
+    },
+    {
+     "ma": "D-1912A",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 94.39,
+     "huong": "TN",
+     "gia": 8.191
+    },
+    {
+     "ma": "D-1912B",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 78.16,
+     "huong": "TN",
+     "gia": 6.782
+    },
+    {
+     "ma": "D-2311",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 78.16,
+     "huong": "TN",
+     "gia": 6.874
+    },
+    {
+     "ma": "D-2312",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 94.39,
+     "huong": "TN",
+     "gia": 8.301
+    },
+    {
+     "ma": "D-2312A",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 94.39,
+     "huong": "TN",
+     "gia": 8.301
+    },
+    {
+     "ma": "D-2312B",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 78.16,
+     "huong": "TN",
+     "gia": 6.874
+    },
+    {
+     "ma": "D-3302",
+     "toa": "D · chuyển nhượng",
+     "loai": "1PN+1",
+     "dt": 68.12,
+     "huong": "TB",
+     "gia": 5.93
+    },
+    {
+     "ma": "D-3311",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 78.16,
+     "huong": "TN",
+     "gia": 7.102
+    },
+    {
+     "ma": "D-3312",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 94.39,
+     "huong": "TN",
+     "gia": 8.577
+    },
+    {
+     "ma": "D-3312A",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 94.39,
+     "huong": "TN",
+     "gia": 8.577
+    },
+    {
+     "ma": "D-3312B",
+     "toa": "D · chuyển nhượng",
+     "loai": "2PN",
+     "dt": 78.16,
+     "huong": "TN",
+     "gia": 7.102
+    },
+    {
+     "ma": "R1-1402",
+     "toa": "R1 · Ruby",
+     "loai": "2PN",
+     "dt": 73.27,
+     "huong": "ĐN",
+     "gia": 5.741
+    },
+    {
+     "ma": "R1-1403",
+     "toa": "R1 · Ruby",
+     "loai": "2PN",
+     "dt": 82.88,
+     "huong": "ĐN",
+     "gia": 6.494
+    },
+    {
+     "ma": "R1-1405",
+     "toa": "R1 · Ruby",
+     "loai": "3PN",
+     "dt": 98.39,
+     "huong": "ĐB",
+     "gia": 8.79
+    },
+    {
+     "ma": "R1-1412A",
+     "toa": "R1 · Ruby",
+     "loai": "1PN",
+     "dt": 44.88,
+     "huong": "ĐN",
+     "gia": 3.71
+    },
+    {
+     "ma": "R1-1412B",
+     "toa": "R1 · Ruby",
+     "loai": "2PN",
+     "dt": 77.02,
+     "huong": "ĐN",
+     "gia": 6.034
+    },
+    {
+     "ma": "R1-2002",
+     "toa": "R1 · Ruby",
+     "loai": "2PN",
+     "dt": 73.27,
+     "huong": "ĐN",
+     "gia": 5.899
+    },
+    {
+     "ma": "R1-2005",
+     "toa": "R1 · Ruby",
+     "loai": "3PN",
+     "dt": 98.39,
+     "huong": "ĐB",
+     "gia": 9.032
+    },
+    {
+     "ma": "R1-2012A",
+     "toa": "R1 · Ruby",
+     "loai": "1PN",
+     "dt": 44.88,
+     "huong": "ĐN",
+     "gia": 3.813
+    },
+    {
+     "ma": "R1-2012B",
+     "toa": "R1 · Ruby",
+     "loai": "2PN",
+     "dt": 77.02,
+     "huong": "ĐN",
+     "gia": 6.201
+    },
+    {
+     "ma": "R2-1402",
+     "toa": "R2 · Ruby",
+     "loai": "2PN",
+     "dt": 73.27,
+     "huong": "ĐN",
+     "gia": 5.895
+    },
+    {
+     "ma": "R2-1403",
+     "toa": "R2 · Ruby",
+     "loai": "2PN",
+     "dt": 82.88,
+     "huong": "ĐN",
+     "gia": 6.668
+    },
+    {
+     "ma": "R2-1403A",
+     "toa": "R2 · Ruby",
+     "loai": "3PN",
+     "dt": 88.12,
+     "huong": "TN",
+     "gia": 7.216
+    },
+    {
+     "ma": "R2-1406",
+     "toa": "R2 · Ruby",
+     "loai": "3PN",
+     "dt": 98.39,
+     "huong": "TN",
+     "gia": 7.323
+    },
+    {
+     "ma": "R2-1406A",
+     "toa": "R2 · Ruby",
+     "loai": "3PN",
+     "dt": 92.45,
+     "huong": "TN",
+     "gia": 7.57
+    },
+    {
+     "ma": "R2-1412B",
+     "toa": "R2 · Ruby",
+     "loai": "2PN",
+     "dt": 77.02,
+     "huong": "ĐN",
+     "gia": 6.034
+    },
+    {
+     "ma": "R2-1415",
+     "toa": "R2 · Ruby",
+     "loai": "1PN",
+     "dt": 45.7,
+     "huong": "ĐN",
+     "gia": 4.232
+    },
+    {
+     "ma": "R2-2002",
+     "toa": "R2 · Ruby",
+     "loai": "2PN",
+     "dt": 73.27,
+     "huong": "ĐN",
+     "gia": 6.057
+    },
+    {
+     "ma": "R2-2003A",
+     "toa": "R2 · Ruby",
+     "loai": "3PN",
+     "dt": 88.12,
+     "huong": "TN",
+     "gia": 7.414
+    },
+    {
+     "ma": "R2-2005",
+     "toa": "R2 · Ruby",
+     "loai": "3PN",
+     "dt": 98.39,
+     "huong": "TN",
+     "gia": 7.525
+    },
+    {
+     "ma": "R2-2006",
+     "toa": "R2 · Ruby",
+     "loai": "3PN",
+     "dt": 98.39,
+     "huong": "TN",
+     "gia": 7.525
+    },
+    {
+     "ma": "R2-2006A",
+     "toa": "R2 · Ruby",
+     "loai": "3PN",
+     "dt": 92.45,
+     "huong": "TN",
+     "gia": 7.779
+    },
+    {
+     "ma": "R2-2012B",
+     "toa": "R2 · Ruby",
+     "loai": "2PN",
+     "dt": 77.02,
+     "huong": "ĐN",
+     "gia": 6.201
+    }
+   ],
+   "csbh": {},
+   "gomvat": true,
+   "capnhat": "22/12/2026"
+  },
+  {
+   "id": "futa-kim-an",
+   "ten": "FUTA Kim An",
+   "can": [],
+   "csbh": {}
+  },
+  {
+   "id": "futa-kim-phat",
+   "ten": "FUTA Kim Phát",
+   "can": [],
+   "csbh": {}
   }
  ]
 };

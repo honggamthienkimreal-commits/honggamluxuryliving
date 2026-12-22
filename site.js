@@ -4,7 +4,7 @@
   if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});rvs.forEach(r=>io.observe(r))}else rvs.forEach(r=>r.classList.add('in'));
 
   document.querySelectorAll('.gal').forEach(g=>{const st=g.querySelector('.strip');const step=d=>st.scrollBy({left:d*(st.firstElementChild.offsetWidth+16),behavior:'smooth'});g.querySelector('.pv').addEventListener('click',()=>step(-1));g.querySelector('.nx').addEventListener('click',()=>step(1));st.tabIndex=0;st.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)})});
-  const f=document.getElementById('f'),ok=document.getElementById('ok'),msg=document.getElementById('msg'),d=document.getElementById('d');
+  const CHUA='Chưa chọn dự án',f=document.getElementById('f'),ok=document.getElementById('ok'),msg=document.getElementById('msg'),d=document.getElementById('d');
   document.querySelectorAll('[data-proj]').forEach(a=>a.addEventListener('click',e=>{if(d){d.value=a.dataset.proj}else{e.preventDefault();location.href='lien-he.html?duan='+encodeURIComponent(a.dataset.proj)}}));
   /* ===== CSKH: báo khách về Telegram qua cầu nối Google Apps Script =====
    Trên claude.ai trình duyệt chặn gửi ra ngoài: khách được chuyển sang WhatsApp/Zalo.
@@ -28,29 +28,31 @@
   const tgLink=x=>{const s=/TikTok/.test(x.nguon)?'t':/Facebook/.test(x.nguon)?'f':'w';let p='w'+s+(DA[x.duan]||'x')+(NC[x.nhucau]||'k')+(x.muc==='nong'?'n':'a')+String(x.sdt||'').replace(/\D/g,'').slice(0,12);const n=b64(x.ten||''),room=Math.floor((64-p.length-1)/4)*4;if(n&&room>=4)p+='_'+n.slice(0,room);return 'https://t.me/honggam_cskh_bot?start='+p};
   if(f)f.addEventListener('submit',async e=>{
     e.preventDefault();
-    const v=id=>document.getElementById(id).value.trim();
+    const v=id=>document.getElementById(id).value.trim(),pe=document.getElementById('p');
+    if(v('p').replace(/\D/g,'').length<9){pe.setCustomValidity(window.HG_LANG==='en'?'Phone number looks incorrect':'Số điện thoại chưa đúng');pe.reportValidity();return}
     const x={nguon:nguon(),muc:/giữ căn|đặt cọc|xem nhà|xem thực tế/i.test(v('t'))?'nong':'am',ten:v('n'),sdt:v('p').replace(/[^\d+]/g,''),duan:v('d'),nhucau:v('m'),loinhan:v('t')};
-    msg.textContent=`Chào chị, em là ${v('n')} (${v('p')}).\nEm quan tâm: ${v('d')} – mục đích ${v('m').toLowerCase()}.${v('t')?'\n'+v('t'):''}\nNhờ chị gửi bảng hàng và tư vấn giúp em ạ.`;
+    msg.textContent=`Chào Hồng Gấm, tôi là ${v('n')} (${v('p')}).\nDự án quan tâm: ${v('d')}. Mục đích: ${v('m').toLowerCase()}.${v('t')?'\n'+v('t'):''}\nNhờ Gấm gửi bảng hàng và tư vấn giúp tôi.`;
     document.getElementById('wa').href='https://wa.me/84935082086?text='+encodeURIComponent(msg.textContent);
     const sent=x.sdt.length>=9&&await send(x);
     document.getElementById('okt').textContent=sent?'Đã gửi yêu cầu.':'Tin nhắn đã sẵn sàng.';
-    document.getElementById('okd').textContent=sent?' Cảm ơn anh chị '+x.ten+', chị Hồng Gấm sẽ gọi số '+v('p')+(OPEN?' trong 15 phút.':' trước 9h sáng mai.')+' Cần gấp, anh chị gọi 0935 082 086.':' Bấm chép rồi dán vào Zalo, hoặc gửi thẳng qua WhatsApp để chị phản hồi ngay.';
+    document.getElementById('okd').textContent=sent?' Cảm ơn anh chị '+x.ten+', Hồng Gấm sẽ gọi số '+v('p')+(OPEN?' trong 15 phút.':' trước 9h sáng mai.')+' Cần gấp, anh chị gọi 0935 082 086.':' Bấm chép rồi dán vào Zalo, hoặc gửi thẳng qua WhatsApp cho Gấm.';
     msg.hidden=sent;document.getElementById('okb').style.display=sent?'none':'flex';
     ok.style.display='block';ok.scrollIntoView({block:'nearest'});
   });
+  if(f)document.getElementById('p').addEventListener('input',e=>e.target.setCustomValidity(''));
   /* Trên claude.ai: 1 lần bấm mở thẳng WhatsApp với nội dung điền sẵn */
   if(f&&onClaude){
     const sb=document.getElementById('sb'),sbw=document.getElementById('sbw');
     sb.style.display='none';sbw.style.display='inline-flex';
     const val=id=>document.getElementById(id).value.trim();
-    const mk=()=>`Chào chị, em là ${val('n')} (${val('p')}).\nEm quan tâm: ${val('d')} – mục đích ${val('m').toLowerCase()}.${val('t')?'\n'+val('t'):''}\nNhờ chị gửi bảng hàng và tư vấn giúp em ạ.`;
+    const mk=()=>`Chào Hồng Gấm, tôi là ${val('n')} (${val('p')}).\nDự án quan tâm: ${val('d')}. Mục đích: ${val('m').toLowerCase()}.${val('t')?'\n'+val('t'):''}\nNhờ Gấm gửi bảng hàng và tư vấn giúp tôi.`;
     const upd=()=>{sbw.href=tgLink({nguon:nguon(),muc:/giữ căn|đặt cọc|xem nhà|xem thực tế/i.test(val('t'))?'nong':'am',ten:val('n'),sdt:val('p'),duan:val('d'),nhucau:val('m')})};
     f.addEventListener('input',upd);f.addEventListener('change',upd);upd();
     sbw.addEventListener('click',e=>{
       if(!f.reportValidity()){e.preventDefault();return}
       upd();msg.textContent=mk();msg.hidden=true;
       document.getElementById('okt').textContent='Đã mở Telegram.';
-      document.getElementById('okd').textContent=' Anh chị bấm Bắt đầu (Start) trong Telegram để gửi yêu cầu, chị Hồng Gấm nhận ngay và phản hồi trong 15 phút. Chưa có Telegram? Nhắn Zalo 0935 082 086.';
+      document.getElementById('okd').textContent=' Anh chị bấm Bắt đầu (Start) trong Telegram để gửi yêu cầu, Hồng Gấm sẽ phản hồi. Chưa có Telegram? Nhắn Zalo 0935 082 086.';
       document.getElementById('okb').style.display='none';
       ok.style.display='block';
     });
@@ -81,12 +83,19 @@
 
   /* Link cũ dạng #trang-... hoặc #muc trên trang chủ: chuyển sang trang riêng */
   {const OLD={'du-an':'bat-dong-san.html','loai-hinh':'bat-dong-san.html','quy-can':'bang-hang.html','bang-hang':'bang-hang.html','dich-vu':'tu-van-dau-tu.html','tin-tuc':'tin-tuc.html','hanh-trinh':'gioi-thieu.html','ve-toi':'gioi-thieu.html','lien-he':'lien-he.html'};
+   if(/bat-dong-san/.test(location.pathname))OLD.vinhomes=OLD['hai-van-bay']='nha-pho-biet-thu.html#vinhomes';
    const go=()=>{const h=location.hash.slice(1),m=/^trang-(.+)$/.exec(h);
    if(m)location.replace('du-an-'+m[1]+'.html');else if(h&&!document.getElementById(h)&&OLD[h])location.replace(OLD[h])};
    go();addEventListener('hashchange',go);}
   /* Điền sẵn form từ đường link: lien-he.html?duan=...&muc=...&loinhan=... */
   {const q=new URLSearchParams(location.search),set=(id,v)=>{const e=document.getElementById(id);if(e&&v){if(e.tagName==='SELECT'&&![...e.options].some(o=>o.value===v))return;e.value=v}};
-   set('d',q.get('duan'));set('m',q.get('muc'));set('t',q.get('loinhan'));}
+   /* Dự án trong form: theo đường link, rồi theo trang đang xem, rồi theo dự án vừa xem trước đó. Khách tự chọn thì giữ nguyên. */
+   const TEN={'sun-saphia':'Sun Saphia Residence','hai-van-bay':'Vinhomes Hải Vân Bay','fours-tower':'FourS Tower','symphony-5':'Sun Symphony 5','cora-tower':'Cora Tower','capital-square':'Capital Square','newtown-diamond':'Newtown Diamond','futa-kim-an':'FUTA Kim An','futa-kim-phat':'FUTA Kim Phát'};
+   const nho=v=>{try{if(v===undefined)return sessionStorage.getItem('duanxem')||'';sessionStorage.setItem('duanxem',v)}catch(_){return ''}};
+   const id=q.get('duan');set('d',TEN[id]||id);set('m',q.get('muc'));set('t',q.get('loinhan'));
+   if(d){d.addEventListener('change',()=>{d.dataset.tay='1'});
+    if(d.value===CHUA){if(!/bds-cho-thue/.test(location.pathname))set('d',nho())}else if(d.value!=='Nhiều dự án')nho(d.value);
+    document.addEventListener('duanchon',e=>{nho(e.detail);if(!d.dataset.tay)set('d',e.detail)})}}
   /* Menu điện thoại */
   {const bt=document.getElementById('mbtn'),nv=document.getElementById('menu');
    if(bt&&nv){const tg=o=>{document.body.classList.toggle('mopen',o);bt.setAttribute('aria-expanded',String(o))};
@@ -95,9 +104,9 @@
     addEventListener('keydown',e=>{if(e.key==='Escape')tg(false)})}}
   /* ===== Trợ lý chat theo kịch bản CSKH ===== */
   const KB={
-   gia:{q:'Nhận bảng giá',muc:'am',next:1,a:'Dạ, bảng giá và chính sách tháng 12 Gấm gửi anh chị qua Zalo nhé. Anh chị quan tâm dự án nào ạ?'},
+   gia:{q:'Nhận bảng giá',muc:'am',next:1,a:'Dạ, bảng giá và chính sách mới nhất Gấm gửi anh chị qua Zalo nhé. Anh chị quan tâm dự án nào ạ?'},
    vay:{q:'Chính sách vay',muc:'am',a:'Dạ, Gấm tính giúp anh chị phương án vay và số tiền trả hằng tháng theo căn cụ thể. Anh chị cho Gấm xin tên và SĐT Zalo nhé.'},
-   giu:{q:'Giữ căn',muc:'nong',a:'Dạ, quỹ căn đẹp tháng này còn ít. Anh chị cho Gấm xin tên, SĐT và căn quan tâm, Gấm kiểm tra và gọi lại trong 15 phút.'},
+   giu:{q:'Giữ căn',muc:'nong',a:'Dạ, anh chị cho Gấm xin tên, SĐT và căn quan tâm. Gấm kiểm tra tình trạng căn rồi liên hệ lại ạ.'},
    xem:{q:'Đặt lịch xem nhà',muc:'nong',a:'Dạ, Gấm đưa đón anh chị xem nhà mẫu và thực địa tại Đà Nẵng. Anh chị cho Gấm xin SĐT và ngày muốn xem để xác nhận lịch ạ.'},
    khac:{q:'Hỏi khác',muc:'am',a:'Dạ, anh chị cứ để lại câu hỏi, Gấm trả lời ngay. Để gửi thêm tài liệu, anh chị cho Gấm xin SĐT Zalo nhé.'}
   };
@@ -108,7 +117,7 @@
   const bot=t=>add('bot',t),me=t=>add('me',t),later=fn=>setTimeout(fn,450);
   const qr=items=>{const w=document.createElement('div');w.className='qr';for(const[l,fn,href]of items){const b=document.createElement(href?'a':'button');b.textContent=l;if(href){b.href=href;b.target='_blank';b.rel='noopener'}else b.type='button';b.onclick=()=>{if(!href)w.remove();fn&&fn()};w.append(b)}cb.append(w);down()};
   const menu=()=>qr(Object.entries(KB).map(([k,o])=>[o.q,()=>pick(k)]));
-  const pick=k=>{const o=KB[k];st={k,muc:o.muc,chon:o.q};me(o.q);later(()=>{bot(o.a);o.next?qr([['Sun Saphia',()=>duan('Sun Saphia Residence')],['Hải Vân Bay',()=>duan('Vinhomes Hải Vân Bay')],['FourS Tower',()=>duan('FourS Tower')],['Symphony 5',()=>duan('Sun Symphony 5')],['Cora Tower',()=>duan('Cora Tower')],['Nhiều dự án',()=>duan('Nhiều dự án')]]):lead()})};
+  const pick=k=>{const o=KB[k];st={k,muc:o.muc,chon:o.q,duan:d&&d.value!==CHUA?d.value:''};me(o.q);later(()=>{bot(o.a);o.next?qr([['Sun Saphia',()=>duan('Sun Saphia Residence')],['Hải Vân Bay',()=>duan('Vinhomes Hải Vân Bay')],['FourS Tower',()=>duan('FourS Tower')],['Symphony 5',()=>duan('Sun Symphony 5')],['Cora Tower',()=>duan('Cora Tower')],['Capital Square',()=>duan('Capital Square')],['Newtown Diamond',()=>duan('Newtown Diamond')],['FUTA Kim An',()=>duan('FUTA Kim An')],['FUTA Kim Phát',()=>duan('FUTA Kim Phát')],['Nhiều dự án',()=>duan('Nhiều dự án')]]):lead()})};
   const duan=p=>{st.duan=p;me(p);later(()=>{bot('Dạ, anh chị cho Gấm xin tên và SĐT Zalo để Gấm gửi bảng giá '+p+' nhé.');lead()})};
   const lead=()=>{const fm=document.createElement('form');fm.className='lf';fm.innerHTML='<input name="ten" required placeholder="Họ và tên" aria-label="Họ và tên" autocomplete="name"><input name="sdt" required type="tel" placeholder="Số điện thoại / Zalo" aria-label="Số điện thoại" autocomplete="tel"><input name="ghi" aria-label="Lời nhắn"><button class="btn" type="submit">Gửi cho Gấm</button><button type="button" class="skip">Chưa muốn để số</button>';
    const E=fm.elements;E.ghi.placeholder=NOTE[st.k]||'Lời nhắn';E.sdt.oninput=()=>E.sdt.setCustomValidity('');
@@ -121,15 +130,16 @@
     if(!sent){const t=txt(x);bot('Để Gấm nhận ngay, anh chị bấm "Gửi qua Telegram" rồi bấm Bắt đầu (Start). Hoặc gửi qua WhatsApp, Zalo (nội dung đã được sao chép, chỉ cần dán).');qr([['Gửi qua Telegram',null,tgLink(x)],['WhatsApp',null,'https://wa.me/84935082086?text='+encodeURIComponent(t)],['Zalo',()=>copy(t),'https://zalo.me/0935082086']])}
     qr([['Hỏi thêm',menu]])};
    cb.append(fm);down();E.ten.focus()};
-  const greet=()=>{bot(OPEN?'Dạ chào anh chị, Hồng Gấm đây ạ, chuyên viên tư vấn các dự án Sun Group và Vinhomes tại Đà Nẵng. Anh chị đang quan tâm nội dung nào ạ?':'Dạ chào anh chị, Hồng Gấm đây ạ. Hiện ngoài giờ trực (8h–21h), anh chị cứ để lại thông tin, Gấm liên hệ lại trước 9h sáng mai. Anh chị quan tâm nội dung nào ạ?');menu()};
-  $('#ch-st').textContent=OPEN?'Đang trực tuyến · trả lời trong 5 phút':'Ngoài giờ · phản hồi trước 9h sáng';
+  const greet=()=>{bot(OPEN?'Dạ chào anh chị, Hồng Gấm đây ạ, chuyên viên tư vấn các dự án căn hộ, nhà phố, biệt thự tại Đà Nẵng. Anh chị đang quan tâm nội dung nào ạ?':'Dạ chào anh chị, Hồng Gấm đây ạ. Hiện ngoài giờ trực (8h–21h), anh chị cứ để lại thông tin, Gấm liên hệ lại trước 9h sáng mai. Anh chị quan tâm nội dung nào ạ?');menu()};
+  $('#ch-st').textContent=OPEN?'Trong giờ trực · phản hồi trong 15 phút':'Ngoài giờ · phản hồi trước 9h sáng';
   const open=()=>{$('#chat').hidden=false;$('#teaser').hidden=true;$('#fab').textContent='Đóng';$('#fab').setAttribute('aria-expanded','true');if(!started){started=true;greet()}try{sessionStorage.setItem('chat','1')}catch(_){}};
-  const close=()=>{$('#chat').hidden=true;$('#fab').textContent='Tư vấn trực tiếp';$('#fab').setAttribute('aria-expanded','false')};
+  const close=()=>{$('#chat').hidden=true;$('#fab').textContent='Tư vấn ngay';$('#fab').setAttribute('aria-expanded','false')};
   $('#fab').onclick=()=>$('#chat').hidden?open():close();
   document.querySelectorAll('a[href="#chat-mo"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open()}));
   $('#ch-x').onclick=close;$('#teaser').onclick=open;
   addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#chat').hidden)close()});
-  setTimeout(()=>{let s='';try{s=sessionStorage.getItem('chat')||''}catch(_){}if(!s&&$('#chat').hidden)$('#teaser').hidden=false},15000);
+  /* Lời mời chat: sau 15 giây và khi khách đã cuộn qua ảnh chân dung đầu trang chủ */
+  setTimeout(()=>{const hero=document.querySelector('.hero');const moi=()=>{if(hero&&hero.getBoundingClientRect().bottom>0)return;removeEventListener('scroll',moi);let s='';try{s=sessionStorage.getItem('chat')||''}catch(_){}if(!s&&$('#chat').hidden)$('#teaser').hidden=false};addEventListener('scroll',moi,{passive:true});moi()},15000);
   const cpb=document.getElementById('cp');if(cpb)cpb.addEventListener('click',async e=>{
     try{await navigator.clipboard.writeText(msg.textContent);e.target.textContent='Đã chép ✓'}catch(_){e.target.textContent='Hãy bôi đen để chép'}
   });
