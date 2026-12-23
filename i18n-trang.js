@@ -1,5 +1,12 @@
 /* Bản tiếng Anh cho câu chữ các trang. File này do tools/dung_web.py sinh ra, đừng sửa tay. */
 window.HG_EN={
+"Ảnh thực tế: Hồ bơi ngoài trời SAM Towers": "Actual photo: SAM Towers outdoor pool",
+"Ảnh thực tế: Phòng yoga nhìn ra sông": "Actual photo: Yoga room with river view",
+"Ảnh thực tế: Khu máy tập trong phòng gym": "Actual photo: Machine area in the gym",
+"Ảnh thực tế: Khu tập tạ trong phòng gym": "Actual photo: Free-weight area in the gym",
+"Đã bàn giao từ cuối tháng 11/2026. Gấm xác nhận lịch nhận nhà của từng căn khi tư vấn": "Handover began in late November 2026. Gam will confirm the schedule for each unit when advising",
+"Masterise Homes bàn giao căn hộ tại Đà Nẵng": "Masterise Homes hands over apartments in Da Nang",
+"Masteri Rivera Danang bắt đầu bàn giao căn hộ từ cuối tháng 11/2026.": "Masteri Rivera Danang began handing over apartments in late November 2026.",
 "Ảnh thực tế": "Actual photo",
 "Ảnh thực tế: Hồ bơi, phía xa là Lotte Mart": "Actual photo: The pool, with Lotte Mart in the distance",
 "Ảnh thực tế: Khu vui chơi trẻ em": "Actual photo: Children’s play area",
@@ -29,7 +36,6 @@ window.HG_EN={
 "2 tòa A và B, cao 39 tầng, 2 tầng hầm đỗ xe, khu đất 18.296 m²": "Towers A and B, 39 floors, 2 parking basements, 18,296 m² site",
 "1PN+, 2PN, 2PN+, 3PN và Dual Key": "1BR+, 2BR, 2BR+, 3BR and Dual Key",
 "Khác nhau theo từng trục căn. Anh chị nhắn Gấm để nhận mặt bằng của loại căn quan tâm": "Varies by unit line. Message Gam for the floor plan of the type you want",
-"Dự kiến Quý 4/2026. Gấm xác nhận lại tiến độ mới nhất khi tư vấn": "Expected Q4/2026. Gam will confirm the latest progress when advising",
 "Trước khi mua": "Before you buy",
 "Trong nhà": "Indoors",
 "Sảnh đón, phòng gym và yoga, không gian làm việc chung, phòng đa năng, khu vui chơi cho trẻ.": "Lobby, gym and yoga room, co-working space, multi-purpose room and indoor play area.",
