@@ -1,5 +1,9 @@
 /* Bản tiếng Anh cho câu chữ các trang. File này do tools/dung_web.py sinh ra, đừng sửa tay. */
 window.HG_EN={
+"Tour 360°": "360° tour",
+"Tham quan 360°": "Take the 360° tour",
+"Xoay góc nhìn và đi qua từng điểm ngay trên điện thoại hoặc máy tính. Tour mở ở thẻ mới.": "Look around and move between points on your phone or computer. The tour opens in a new tab.",
+"◎ Mở tour 360°": "◎ Open the 360° tour",
 "Tranh vẽ minh họa, thể hiện không khí khu vực, không phải hình ảnh thực tế hay phối cảnh của dự án.": "Artwork to convey the setting. It is not a photo or rendering of the project.",
 "Trước khi đặt cọc, anh chị nên xem giấy tờ dự án và hợp đồng của đúng căn mình chọn. Gấm cùng anh chị đọc từng mục": "Before paying a deposit, review the project papers and the contract for your chosen unit. Gam will go through each item with you",
 "Quy Mỹ, Hòa Cường": "Quy My, Hoa Cuong",
