@@ -54,8 +54,7 @@
   const LOAI_EN={'Liền kề':'Townhouse','Song lập':'Semi-detached villa','Đơn lập':'Detached villa','1PN':'1BR','1PN+':'1BR+','2PN':'2BR','2PN+1':'2BR+1','1PN+1':'1BR+1','3PN':'3BR'};
   const D=window.BANG_HANG; if(!D) return;
   let cur=(D.duan.find(x=>x.can.length)||D.duan[0]).id, lf='', het=false;
-  const hep=matchMedia('(max-width:900px)'), GON=12; // màn hình nhỏ: hiện trước 12 căn
-  try{const q=new URLSearchParams(location.search).get('duan');if(q&&D.duan.some(x=>x.id===q))cur=q}catch(_){}
+    try{const q=new URLSearchParams(location.search).get('duan');if(q&&D.duan.some(x=>x.id===q))cur=q}catch(_){}
   const L=()=>window.HG_LANG==='en'?'en':'vi', t=k=>T[L()][k];
   const f=(x,d=3)=>x==null?'':x.toLocaleString(L()==='en'?'en-US':'vi-VN',{minimumFractionDigits:Math.min(2,d),maximumFractionDigits:d});
   const lo=x=>L()==='en'?(LOAI_EN[x]||x):x, hu=x=>L()==='en'?(HUONG_EN[x]||x):x;
@@ -87,9 +86,9 @@
       const loais=[...new Set(p.can.map(u=>u.loai))];
       $('bh-loai').innerHTML=loais.length>1?[['',t('tat')],...loais.map(x=>[x,lo(x)])].map(([v,n])=>`<button type="button" data-v="${v}" aria-pressed="${v===lf}">${n}</button>`).join(''):'';
       $('bh-loai').querySelectorAll('button').forEach(b=>b.onclick=()=>{lf=b.dataset.v;het=false;render()});
-      const loc=p.can.filter(u=>!lf||u.loai===lf), rows=hep.matches&&!het?loc.slice(0,GON):loc;
+      const loc=p.can.filter(u=>!lf||u.loai===lf), rows=loc;
       $('bh-dem').textContent=t('dem')(loc.length);
-      const cols=hv?['ma','khu','loai','dat','huong','gia','tts','vay','']:cs?['ma','toa','loai','dt','huong','gia','']:['ma','loai','dt','huong','gia','tts','vay',''];
+      const cols=hv?['khu','ma','loai','dat','huong','gia','tts','vay','']:cs?['toa','ma','loai','dt','huong','gia','']:['ma','loai','dt','huong','gia','tts','vay',''];
       const num=['dt','dat','gia','tts','vay'];
       $('bh-ngay').textContent=p.capnhat?p.capnhat+(L()==='en'?' (date retrieved)':' (ngày lấy bảng)'):D.capnhat;
       $('bh-gt').innerHTML=[['gia',cs&&!p.gomvat?'gGia2':'gGia'],...(cs?[]:[['tts','gTts'],['vay','gVay']])].map(([k,g])=>`<div><dt>${t(k)}</dt><dd>${t(g)}</dd></div>`).join('');
@@ -106,6 +105,6 @@
   ['bh-tabs','bh-loai','bh-dem','bh-gt','bh-h','bh-b','bh-them','bh-trong','bh-cs','qc-tom','qc-ngay'].forEach(id=>{const e=document.getElementById(id);e&&e.setAttribute('data-noi18n','')});
   render();
   document.addEventListener('langchange',render);
-  if(hep.addEventListener)hep.addEventListener('change',render);
+
   if($('bh-b'))addEventListener('DOMContentLoaded',chon); // sau khi site.js đã sẵn sàng
 })();
