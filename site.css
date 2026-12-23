@@ -444,3 +444,10 @@ ul.chk li::before{content:"";position:absolute;left:4px;top:20px;width:10px;heig
 .gn>img{display:block;width:100%;height:auto;object-fit:contain;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .gn .jump a{border-radius:14px;padding:12px 20px;line-height:1.5}.gn .acts{margin-top:28px}
 @media(max-width:820px){.gn{grid-template-columns:1fr}.gn>img{max-width:420px;margin:0 auto}}
+
+/* Chân dung Hồng Gấm: hiển thị nguyên khung ảnh gốc 2:3, không cắt, không phủ màu */
+.ph{aspect-ratio:auto;background:var(--card);border:1px solid var(--line);display:block}.ph::after{content:none}.ph img{display:block;width:100%;height:auto}
+.hpic{padding-bottom:56px}.hpic img{width:auto;height:min(60vh,600px);max-width:100%;border:1px solid rgba(196,164,124,.5);border-radius:10px;filter:none}
+.ch-h img{width:32px;height:48px;border-radius:4px;object-fit:contain}
+.about.cc{align-items:start}.cc p{font-size:17px;line-height:1.85}.cc .vals{margin-top:34px}
+@media(max-width:820px){.hpic{padding-bottom:110px}.hpic img{height:auto;width:min(100%,340px)}}
