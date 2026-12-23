@@ -1,5 +1,11 @@
 /* Bản tiếng Anh cho câu chữ các trang. File này do tools/dung_web.py sinh ra, đừng sửa tay. */
 window.HG_EN={
+"Ảnh thực tế": "Actual photo",
+"Ảnh thực tế: Hồ bơi, phía xa là Lotte Mart": "Actual photo: The pool, with Lotte Mart in the distance",
+"Ảnh thực tế: Khu vui chơi trẻ em": "Actual photo: Children’s play area",
+"Ảnh thực tế: Cây xanh và lối dạo cạnh sân chơi": "Actual photo: Greenery and path beside the playground",
+"Ảnh thực tế: Sân pickleball": "Actual photo: Pickleball courts",
+"Ảnh thực tế: Lotte Mart nhìn từ sân pickleball của dự án": "Actual photo: Lotte Mart seen from the project’s pickleball courts",
 "Tour 360°": "360° tour",
 "Tham quan 360°": "Take the 360° tour",
 "Xoay góc nhìn và đi qua từng điểm ngay trên điện thoại hoặc máy tính. Tour mở ở thẻ mới.": "Look around and move between points on your phone or computer. The tour opens in a new tab.",
