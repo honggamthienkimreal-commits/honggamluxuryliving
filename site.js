@@ -9,6 +9,9 @@
   /* Nút tư vấn theo từng mục dịch vụ: điền sẵn Mục đích và Lời nhắn, không đè lời khách đã tự viết */
   document.querySelectorAll('[data-muc]').forEach(a=>a.addEventListener('click',()=>{const m=document.getElementById('m'),t=document.getElementById('t');if(!m||!t)return;m.value=a.dataset.muc;
     if(!t.value.trim()||t.value===t.dataset.tu){t.value=(window.HG_LANG==='en'?a.dataset.nhanEn:a.dataset.nhan)||'';t.dataset.tu=t.value}}));
+  /* Tin tức: lọc bài theo nhóm; link tin-tuc.html?nhom=... mở sẵn đúng nhóm */
+  {const nb=[...document.querySelectorAll('.nhom button')],loc=n=>{if(!nb.some(b=>b.dataset.n===n))n='';nb.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.n===n)));document.querySelectorAll('#ds-bai [data-nhom]').forEach(a=>{a.hidden=!!n&&a.dataset.nhom!==n})};
+   if(nb.length){nb.forEach(b=>b.addEventListener('click',()=>loc(b.dataset.n)));loc(new URLSearchParams(location.search).get('nhom')||'')}}
   /* ===== CSKH: báo khách về Telegram qua cầu nối Google Apps Script =====
    Trên claude.ai trình duyệt chặn gửi ra ngoài: khách được chuyển sang WhatsApp/Zalo.
    Khi website đặt trên Netlify/tên miền riêng: mỗi khách để lại số sẽ báo thẳng về Telegram. */
