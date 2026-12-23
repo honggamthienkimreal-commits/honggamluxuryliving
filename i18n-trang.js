@@ -1,5 +1,8 @@
 /* Bản tiếng Anh cho câu chữ các trang. File này do tools/dung_web.py sinh ra, đừng sửa tay. */
 window.HG_EN={
+"Toàn cảnh SAM Towers bên đường Như Nguyệt và sông Hàn": "SAM Towers by Nhu Nguyet street and the Han River",
+"Toàn cảnh tòa nhà": "The building",
+"Ảnh thực tế: Tòa căn hộ SAM Towers nhìn từ đường Như Nguyệt": "Actual photo: The SAM Towers apartment building from Nhu Nguyet street",
 "Ảnh thực tế: Hồ bơi ngoài trời SAM Towers": "Actual photo: SAM Towers outdoor pool",
 "Ảnh thực tế: Phòng yoga nhìn ra sông": "Actual photo: Yoga room with river view",
 "Ảnh thực tế: Khu máy tập trong phòng gym": "Actual photo: Machine area in the gym",
