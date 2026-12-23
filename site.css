@@ -409,3 +409,11 @@ ul.chk li::before{content:"";position:absolute;left:4px;top:20px;width:10px;heig
 @media(max-width:900px){.loc{grid-template-columns:1fr 1fr}.loc .btn{grid-column:1/-1;width:100%}}
 @media(max-width:560px){.loc{grid-template-columns:1fr;padding:20px 18px;gap:14px}}
 .dkhoi{padding-bottom:clamp(56px,7vw,88px)}.dkhoi .svc{margin-top:28px}
+
+/* Nhãn "Hot" và khối sản phẩm nổi bật */
+.hot{display:inline-block;padding:3px 9px;border-radius:999px;background:#c8322b;color:#fff;font:600 10.5px/1.4 "Be Vietnam Pro",sans-serif;letter-spacing:.1em;text-transform:uppercase;vertical-align:middle}
+.hot.goc{position:absolute;top:12px;left:12px;z-index:1;padding:5px 13px;font-size:12px}.art .hot.goc{top:28px;left:28px}
+.hotbox{margin-top:clamp(40px,5vw,64px);padding:clamp(24px,4vw,52px);border:1px solid var(--gold);border-radius:14px;background:var(--card)}
+.hotbox .hh{display:flex;align-items:center;gap:12px;margin-bottom:14px}.hotbox .hh .eb{margin:0}.hotbox .hh .hot{font-size:13px;padding:5px 14px}
+.hcot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 44px;margin:32px 0}
+.albums a.vr2{border-color:#c8322b;color:#fff}
