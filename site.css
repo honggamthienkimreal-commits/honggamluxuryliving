@@ -441,15 +441,17 @@ ul.chk li::before{content:"";position:absolute;left:4px;top:20px;width:10px;heig
 
 /* Góc nhìn Hồng Gấm: ảnh chân dung hiển thị trọn khung, không cắt */
 #goc-nhin{padding-top:0}.gn{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
-.gn>img{display:block;width:100%;height:auto;object-fit:contain;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .gn .jump a{border-radius:14px;padding:12px 20px;line-height:1.5}.gn .acts{margin-top:28px}
-@media(max-width:820px){.gn{grid-template-columns:1fr}.gn>img{max-width:420px;margin:0 auto}}
+@media(max-width:820px){.gn{grid-template-columns:1fr}.gn>.ph{width:100%;max-width:420px;margin:0 auto}}
 
-/* Chân dung Hồng Gấm: hiển thị nguyên khung ảnh gốc 2:3, không cắt, không phủ màu */
-.ph{aspect-ratio:auto;background:var(--card);border:1px solid var(--line);display:block}.ph::after{content:none}.ph img{display:block;width:100%;height:auto}
+/* Chân dung Hồng Gấm (trang chủ, Câu chuyện, Góc nhìn): cùng mặt nạ mềm, quầng champagne tan vào nền đen */
+.ph{aspect-ratio:auto;display:block;overflow:visible;border:0;border-radius:0;background:none;isolation:isolate}.ph::after{content:none}
+.ph::before{content:"";position:absolute;z-index:-1;inset:-3% -16% 4%;background:radial-gradient(closest-side,rgba(196,164,124,.6),rgba(196,164,124,.42) 45%,rgba(196,164,124,.16) 75%,rgba(196,164,124,0))}
+.ph img{display:block;width:100%;height:auto;-webkit-mask:url(img/chan-dung-mask.webp) center/100% 100% no-repeat;mask:url(img/chan-dung-mask.webp) center/100% 100% no-repeat}
 /* Trang chủ: mặt nạ mềm (img/chan-dung-mask.webp) ẩn phông tường, ảnh gốc giữ nguyên; quầng vàng champagne phía sau */
 .hpic img{width:auto;height:min(76vh,680px);max-width:100%;filter:none;-webkit-mask:url(img/chan-dung-mask.webp) center/100% 100% no-repeat;mask:url(img/chan-dung-mask.webp) center/100% 100% no-repeat}
 .hpic::before{bottom:8%;width:min(112%,620px);background:radial-gradient(circle,rgba(196,164,124,.5),rgba(196,164,124,.2) 42%,rgba(196,164,124,0) 70%)}
 .ch-h img{width:32px;height:48px;border-radius:4px;object-fit:contain}
 .about.cc{align-items:start}.cc p{font-size:17px;line-height:1.85}.cc .vals{margin-top:34px}
 @media(max-width:820px){.hpic{padding-bottom:64px}.hpic img{height:auto;width:min(100%,380px)}}
+@media(max-width:820px){.ph::before{left:-4%;right:-4%}}
