@@ -1,5 +1,7 @@
 /* Bản tiếng Anh cho câu chữ các trang. File này do tools/dung_web.py sinh ra, đừng sửa tay. */
 window.HG_EN={
+"Ảnh chân dung mục Góc nhìn Hồng Gấm: vest đen, ngồi cùng máy tính xách tay": "Portrait for Hong Gam’s perspective: black suit, seated with a laptop",
+"Những bài viết giúp anh chị so sánh dự án và chọn căn hộ theo nhịp sống của gia đình.": "Articles to help you compare projects and choose an apartment that fits your family’s way of living.",
 "Tin dự án": "Project news",
 "Thị trường Đà Nẵng": "Da Nang market",
 "Góc nhìn Hồng Gấm": "Hong Gam’s perspective",
