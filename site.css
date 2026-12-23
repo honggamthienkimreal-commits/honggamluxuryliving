@@ -387,3 +387,24 @@ ul.chk li::before{content:"";position:absolute;left:4px;top:20px;width:10px;heig
 /* Tránh tràn khung trên điện thoại */
 .ways a{overflow-wrap:anywhere}
 @media(max-width:640px){.hrow .ln{font-size:clamp(17px,5.2vw,22px);letter-spacing:.1em;white-space:nowrap}.hrow .lr{letter-spacing:.24em;white-space:nowrap}}
+/* Bảng hàng · bộ lọc chọn căn */
+#chon-can{padding-bottom:0}
+.loc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:18px 26px;align-items:end;max-width:1040px;margin:42px auto 0;padding:26px 30px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.loc select{cursor:pointer}.loc select:invalid{color:var(--dim)}
+.loc .btn{min-width:150px;min-height:50px}
+.loc-tb{text-align:center;color:var(--mute);margin:24px auto 0;max-width:70ch}.loc-tb:empty{display:none}
+.loc-kq{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px;margin-top:26px}
+.loc-kq:empty{display:none}
+.lc{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.lc-a{display:block;position:relative;aspect-ratio:16/10;overflow:hidden}
+.lc-a img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s ease}.lc:hover .lc-a img{transform:scale(1.05)}
+.lc-b{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.lc .eb{font-size:10.5px;margin-bottom:6px}.lc h3{font-size:28px;margin:0 0 12px}
+.lc dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:0 0 18px}
+.lc dl div:last-child{grid-column:1/-1}
+.lc dt{font:600 10.5px "Be Vietnam Pro",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.lc dd{margin:2px 0 0;font-size:15px;color:var(--ink)}.lc dd.lc-g{font:500 22px "Cormorant Garamond",Georgia,serif;color:var(--gold)}
+.lc .btn{margin-top:auto;min-height:44px}
+#loc-them{margin-top:24px}
+@media(max-width:900px){.loc{grid-template-columns:1fr 1fr}.loc .btn{grid-column:1/-1;width:100%}}
+@media(max-width:560px){.loc{grid-template-columns:1fr;padding:20px 18px;gap:14px}}

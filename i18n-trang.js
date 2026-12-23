@@ -1,5 +1,10 @@
 /* Bản tiếng Anh cho câu chữ các trang. File này do tools/dung_web.py sinh ra, đừng sửa tay. */
 window.HG_EN={
+"Chọn đúng căn, hiểu rõ giá.": "The right unit, the right price.",
+"Khám phá bảng hàng theo ngân sách, khu vực và loại hình phù hợp với nhu cầu của anh chị.": "Browse the price list by budget, area and property type to match what you need.",
+"Chọn căn theo nhu cầu": "Find a unit for your needs",
+"Bảng hàng từng dự án": "Price list by project",
+"Lọc căn theo nhu cầu": "Filter units by your needs",
 "Chọn đúng căn, hiểu rõ giá, an tâm quyết định.": "The right home, clear pricing, a confident decision.",
 "Theo tài liệu bán hàng, đang đối chiếu văn bản pháp lý": "From sales documents; being checked against legal papers",
 "Sở Xây dựng Đà Nẵng: 4906/SXD-QLN ngày 09/6/2025": "Da Nang Department of Construction: 4906/SXD-QLN of 09/6/2025",
@@ -96,7 +101,7 @@ window.HG_EN={
 "Văn bản của Sở Xây dựng Đà Nẵng ngày 23/12/2025 nêu 171 căn Khu C5b đủ điều kiện được bán": "Da Nang Department of Construction document of 23/12/2025 states that the 171 homes in Zone C5b are eligible for sale",
 "Áp dụng từ 25/03/2026: vay tới 70%, lãi suất 0% trong 12 tháng; thanh toán nhanh chiết khấu 10%. Cần kiểm tra lại khi giữ căn": "From 25/03/2026: loans up to 70% with 0% interest for 12 months; 10% off for fast payment. To be re-checked when reserving",
 "Dự án căn hộ": "Apartments",
-"Nhà phố - Liền kề - Biệt thự": "Townhouses and villas",
+"Nhà phố & Biệt thự": "Townhouses & villas",
 "Sắp ra hàng": "Coming soon",
 "Đang mở bán": "Now selling",
 "Nhận đăng ký tư vấn": "Register interest",
@@ -204,7 +209,7 @@ window.HG_EN={
 "Ảnh dự án chủ yếu là phối cảnh, thuộc chủ đầu tư và đơn vị cung cấp. Thông tin mang tính tham khảo.": "Project images are mostly renderings and belong to the developers and their providers. Information is for reference only.",
 "Căn hộ · Đà Nẵng": "Apartments · Da Nang",
 "Dự án căn hộ chia theo chủ đầu tư. Mỗi dự án có trang riêng với thông tin, hình ảnh và bảng hàng.": "Apartment projects grouped by developer. Each has its own page with details, images and the price list.",
-"Nhà phố - Liền kề - Biệt thự · Đà Nẵng": "Townhouses and villas · Da Nang",
+"Nhà phố & Biệt thự · Đà Nẵng": "Townhouses & villas · Da Nang",
 "Nhà phố, nhà liền kề và biệt thự chia theo chủ đầu tư. Xem mẫu nhà, diện tích lô đất và pháp lý của từng dự án.": "Townhouses and villas grouped by developer. See house designs, plot sizes and legal status for each project.",
 "Nhận bảng giá": "Get the price list",
 "Trang chủ": "Home",
