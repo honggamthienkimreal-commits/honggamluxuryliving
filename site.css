@@ -408,3 +408,4 @@ ul.chk li::before{content:"";position:absolute;left:4px;top:20px;width:10px;heig
 #loc-them{margin-top:24px}
 @media(max-width:900px){.loc{grid-template-columns:1fr 1fr}.loc .btn{grid-column:1/-1;width:100%}}
 @media(max-width:560px){.loc{grid-template-columns:1fr;padding:20px 18px;gap:14px}}
+.dkhoi{padding-bottom:clamp(56px,7vw,88px)}.dkhoi .svc{margin-top:28px}
