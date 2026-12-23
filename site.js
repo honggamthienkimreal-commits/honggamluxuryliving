@@ -6,6 +6,9 @@
   document.querySelectorAll('.gal').forEach(g=>{const st=g.querySelector('.strip');const step=d=>st.scrollBy({left:d*(st.firstElementChild.offsetWidth+16),behavior:'smooth'});g.querySelector('.pv').addEventListener('click',()=>step(-1));g.querySelector('.nx').addEventListener('click',()=>step(1));st.tabIndex=0;st.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)})});
   const CHUA='Chưa chọn dự án',f=document.getElementById('f'),ok=document.getElementById('ok'),msg=document.getElementById('msg'),d=document.getElementById('d');
   document.querySelectorAll('[data-proj]').forEach(a=>a.addEventListener('click',e=>{if(d){d.value=a.dataset.proj}else{e.preventDefault();location.href='lien-he.html?duan='+encodeURIComponent(a.dataset.proj)}}));
+  /* Nút tư vấn theo từng mục dịch vụ: điền sẵn Mục đích và Lời nhắn, không đè lời khách đã tự viết */
+  document.querySelectorAll('[data-muc]').forEach(a=>a.addEventListener('click',()=>{const m=document.getElementById('m'),t=document.getElementById('t');if(!m||!t)return;m.value=a.dataset.muc;
+    if(!t.value.trim()||t.value===t.dataset.tu){t.value=(window.HG_LANG==='en'?a.dataset.nhanEn:a.dataset.nhan)||'';t.dataset.tu=t.value}}));
   /* ===== CSKH: báo khách về Telegram qua cầu nối Google Apps Script =====
    Trên claude.ai trình duyệt chặn gửi ra ngoài: khách được chuyển sang WhatsApp/Zalo.
    Khi website đặt trên Netlify/tên miền riêng: mỗi khách để lại số sẽ báo thẳng về Telegram. */
