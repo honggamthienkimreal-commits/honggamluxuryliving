@@ -21,6 +21,10 @@ Website: https://honggamluxuryliving.vn — căn hộ nghỉ dưỡng cao cấp 
 - Song ngữ Việt / Anh: `i18n.js` + `i18n-trang.js` (sinh tự động).
 - Bảng hàng: `python3 -I tools/cap_nhat_bang_hang.py` cập nhật `bang-hang.js` từ hệ thống link Drive.
 
+## Làm video
+
+Trong Claude Code, gõ `/lam-video` kèm yêu cầu, ví dụ: `/lam-video video 30 giây giới thiệu SAM Towers`. Video xuất ra ở `video-xuat/` (không đưa lên website).
+
 ## Logo
 
 - `logo-mark.svg` – biểu tượng (khung tròn, chữ lồng HG, đường sóng biển)

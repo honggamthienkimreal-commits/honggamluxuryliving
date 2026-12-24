@@ -1,0 +1,40 @@
+{
+  "ten": "sun-spana-duplex",
+  "khung": "doc",
+  "phu_de": true,
+  "canh": [
+    {
+      "hinh": "img/sp5.jpg",
+      "nho": "Sun Spana Tower · Tầng 22",
+      "chu": "Căn hộ có trần cao *6,5 m*",
+      "loi": "Căn hộ trần cao 6,5 mét, ngay bên sông Cẩm Lệ."
+    },
+    {
+      "hinh": "img/sp2.jpg",
+      "nho": "Vị trí",
+      "chu": "Ngay chân cầu *Hòa Xuân*",
+      "phu": "Hai tòa S1 và S2 bên sông Cẩm Lệ",
+      "loi": "Sun Spana Tower nằm ngay chân cầu Hòa Xuân, qua cầu là hướng ra sân bay và trung tâm."
+    },
+    {
+      "hinh": "img/sp8.jpg",
+      "bo_cuc": "vua",
+      "nho": "Penthouse Duplex",
+      "chu": "Tầng 22 có *52 căn*",
+      "phu": "27 căn tòa S1, 25 căn tòa S2",
+      "loi": "Tầng 22 có 52 căn Penthouse Duplex, chia ở hai tòa."
+    },
+    {
+      "hinh": "img/sp6.jpg",
+      "nho": "Cần biết trước",
+      "chu": "Bàn giao *xây thô*",
+      "phu": "Tính thêm sàn, cầu thang và nội thất",
+      "loi": "Căn bàn giao xây thô, nên anh chị nhớ tính thêm chi phí sàn, cầu thang và nội thất."
+    },
+    {
+      "ket": true,
+      "phu": "Nhắn Gấm để nhận mặt bằng và giá mới nhất",
+      "loi": "Anh chị nhắn Gấm để nhận mặt bằng và giá mới nhất từng căn."
+    }
+  ]
+}
